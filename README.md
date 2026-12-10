@@ -22,4 +22,4 @@ The robot autonomously navigates three connected arena sections ($2.44\text{ m} 
 ## 🛠️ Setup & Calibration
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/perabots-2026-robot.git
+  [ git clone [https://github.com/](https://github.com/)<your-username>/perabots-2026-robot.git](https://github.com/Geethma2003/PERABOTS.git)
